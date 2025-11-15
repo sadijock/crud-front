@@ -73,7 +73,7 @@ const TrabajadorTabla = () => {
         if(Window.confirm('Seguro que quieres eliminar el registro')) {
             try {
                 const res = await API.delete('/delete/{id}')
-                obtenerrTrabajadores()
+                obtenerTrabajadores()
             } catch (error) {
                 console.error("Se ha presentado un error", error)
             }
